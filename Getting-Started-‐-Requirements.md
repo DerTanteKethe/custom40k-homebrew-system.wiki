@@ -11,3 +11,19 @@ New Recruit Editor - here we add and edit all the things we will talk about in t
 New Recruit Builder - the end user app, where you can create an army list for playing. We will also use it as a tool to regularly check if our entries and edits actually work as intended.
 
 You can get both Tools here: https://www.newrecruit.eu/download/
+# Adding Units
+To start adding or editing Units, Rules and other things we need a fresh NewRecruit System.
+A NewRecruit System consists of two basic elements:
+
+System Catalogue - which contains the fundamental ruleset and can be considered a rulebook.
+Faction Catalogue -which is specific to each individual army, faction, or race and can be considered a codex or army book.
+
+There is also an optional third element: the Library Catalogue. I won’t go into depth about these in this tutorial but Library Catalogues are used to create “libraries” of shared data that can be used by multiple other Faction Catalogues. Entries in Library Catalogues do not appear in the Builder.
+
+![System Catalogues have two cogwheels as a symbol. The optional Library Catalogues have a document folder with a cogwheel and the Faction Catalogues an open book as a symbol.](url)
+
+***
+
+In this tutorial, we will look at both System and Faction Catalogues, though the focus will be on Faction Catalogues, as they require the most work and maintenance, especially when rules or points change later on.
+We will use examples from the Warhammer 40k 10th Edition System, as well as generic examples, to illustrate each step.
+

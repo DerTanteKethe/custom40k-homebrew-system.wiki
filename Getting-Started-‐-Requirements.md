@@ -15,8 +15,8 @@ You can get both Tools here: https://www.newrecruit.eu/download/
 To start adding or editing Units, Rules and other things we need a fresh NewRecruit System.
 A NewRecruit System consists of two basic elements:
 
-System Catalogue - which contains the fundamental ruleset and can be considered a rulebook.
-Faction Catalogue -which is specific to each individual army, faction, or race and can be considered a codex or army book.
+**System Catalogue** - which contains the fundamental ruleset and can be considered a rulebook.
+**Faction Catalogue** -which is specific to each individual army, faction, or race and can be considered a codex or army book.
 
 There is also an optional third element: the Library Catalogue. I won’t go into depth about these in this tutorial but Library Catalogues are used to create “libraries” of shared data that can be used by multiple other Faction Catalogues. Entries in Library Catalogues do not appear in the Builder.
 

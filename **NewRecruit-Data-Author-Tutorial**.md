@@ -1,6 +1,8 @@
 # **NewRecruit Data Author Tutorial**  
 by Scoots
 
+## **Getting Started ‐ Requirements**
+
 This document is a culmination of resources from:  
 [https://github.com/BSData/catalogue-development/wiki](https://github.com/BSData/catalogue-development/wiki)  
 [https://github.com/Kemp-J/NRDataExamples/tree/main/SimpleForce](https://github.com/Kemp-J/NRDataExamples/tree/main/SimpleForce)  

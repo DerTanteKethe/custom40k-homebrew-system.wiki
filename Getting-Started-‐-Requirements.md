@@ -20,8 +20,8 @@ A NewRecruit System consists of two basic elements:
 **Faction Catalogue** \- which is specific to each individual army, faction, or race and can be considered a codex or army book.
 
 There is also an optional third element: the **Library Catalogue**. I won’t go into depth about these in this tutorial but Library Catalogues are used to create “libraries” of shared data that can be used by multiple other Faction Catalogues. Entries in Library Catalogues do not appear in the Builder.  
-![][image1]  
-System Catalogues have two cogwheels as a symbol. The optional Library Catalogues have a document folder with a cogwheel and the Faction Catalogues an open book as a symbol.
+![alt](https://raw.githubusercontent.com/DerTanteKethe/custom40k-homebrew-system/refs/heads/main/assets/wiki/images/catalogues.png)
+_System Catalogues have two cogwheels as a symbol. The optional Library Catalogues have a document folder with a cogwheel and the Faction Catalogues an open book as a symbol._
 
 In this tutorial, we will look at both System and Faction Catalogues, though the focus will be on Faction Catalogues, as they require the most work and maintenance, especially when rules or points change later on.  
 We will use generic examples, to illustrate each step and also references to the Warhammer 40,000 10th Edition System when appropriate.

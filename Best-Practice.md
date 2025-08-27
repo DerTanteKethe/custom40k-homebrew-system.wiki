@@ -1,4 +1,0 @@
-This tutorial covers and teaches you all the methods that I consider best practice. Keep in mind that the NewRecruit community is not fully unified on what constitutes “best practice”.   
-If you examine different game systems and editions within NewRecruit, you’ll see that people often approach things differently.   
-However, my goal is to build catalogues in a way that ensures compatibility with the “40k cards”-templates for exporting army lists and that content is implemented correctly, so it displays properly when used in the builder or exported from it.  
-I will present different methods for approaching a problem in NewRecruit, in the examples I give later on.

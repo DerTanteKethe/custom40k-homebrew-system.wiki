@@ -239,6 +239,11 @@ At this point, these soldiers are still unarmed.
 The next step is to choose the gear and weapons you want to assign to the squad, and the soldiers "take" them. This approach is clean and transparent for points costs, as you see the cost for each weapon and piece of gear added separately.   
 However, I fear it breaks down with more complex options. For example, if a rule states "a soldier can have a weapon in his right hand and a different one in his left hand," this system cannot handle it. You cannot choose which specific soldier gets the second weapon; New Recruit will assign it for you, essentially at random.
 
+## **Testing your Implentation**
+
+You should test if you have implementet your changes, units etc. correctly by trying to export the whole unit as a 40k Card.
+Usually if this export does not look right something in your implementation is not correct.
+
 ## **FAQ**
 
 **Why does my unit not show up in the Builder?**  

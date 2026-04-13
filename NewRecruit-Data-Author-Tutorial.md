@@ -239,10 +239,56 @@ At this point, these soldiers are still unarmed.
 The next step is to choose the gear and weapons you want to assign to the squad, and the soldiers "take" them. This approach is clean and transparent for points costs, as you see the cost for each weapon and piece of gear added separately.   
 However, I fear it breaks down with more complex options. For example, if a rule states "a soldier can have a weapon in his right hand and a different one in his left hand," this system cannot handle it. You cannot choose which specific soldier gets the second weapon; New Recruit will assign it for you, essentially at random.
 
-## **Testing your Implentation**
+## **Testing your Implementation**
 
-You should test if you have implementet your changes, units etc. correctly by trying to export the whole unit as a 40k Card.
+You should test if you have implemented your changes, units etc. correctly by trying to export the whole unit as a 40k Card.
 Usually if this export does not look right something in your implementation is not correct.
+
+## **Edge cases**
+
+At some point, you may encounter unique rules and conditions in a ruleset that are difficult to implement in NewRecruit. Here, you can find experiences and insights that may guide you in the right direction or be applied(directly or indirectly) to your situation.
+
+**Rule: "You may not select more Poxwalker units than Plague Marine units."**
+
+This can be resolved by adding an OR-Condition Group under the "set Error" modifier. Within that OR-Group, include 12 AND-Condition Groups, each containing the necessary conditions. Since Poxwalkers and Plague Marines are both Troop choices and an army allows 6 Troop choices, you need to account for every possible combination of "Poxwalker > Marines."
+Like this:
+1 Poxwalker, 0 Marines
+2 Poxwalker, 0 Marines
+3 Poxwalker, 0 Marines
+4 Poxwalker, 0 Marines
+5 Poxwalker, 0 Marines
+6 Poxwalker, 0 Marines
+2 Poxwalker, 1 Marine
+And so on...
+Not very elegant, but it works.
+- modifier "add error" mit Text "You may not select more Poxwalker units than Plague Marine units."
+- darunter OR gruppe
+- in der OR Gruppe mehrere AND gruppen mit: 
+1 Poxwalker, 0 Marines  
+2 Poxwalker, 0 Marines  
+3 Poxwalker, 0 Marines  
+4 Poxwalker, 0 Marines  
+5 Poxwalker, 0 Marines  
+6 Poxwalker, 0 Marines  
+2 Poxwalker, 1 Marine  
+und so weiter
+
+
+Second Method
+By assigning a hidden category to your Poxwalkers using your desired error text as the category name, you can use it to trigger the alert. Instead of limiting the number of Poxwalkers directly(e.g. "max 0 Poxwalkers"), constrain the number in that category. This way, the error could read something like: "Roster has X too many selections of "Poxwalkers compared to Plague Marines.""
+Where "Poxwalkers compared to Plague Marines" is the name of the category.  
+	- "Poxwalkers compared to Plague Marines" category erstellen und hidden machen
+	- auf diese ein constrain mit "exactly 0 selections in force
+	- ein modifier "incerement exacntly(force)1
+	- auf den modifier ein repeat machen "repeat 1 times for every 1 selections in force of Plague Marines"
+
+
+**Rule: "Unit can not be the mandatory HQ selection."**
+
+Some HQ units count toward the mandatory HQ selection, such as HQ-Unit A and HQ-Unit B. HQ-Unit C, however, does not(despite being an HQ unit) but still occupies an HQ slot.
+
+Solution:
+Assign a hidden "mandatory HQ" category to all other HQ units. For the HQ unit with the "cannot be the mandatory HQ selection" rule, add an "add error" modifier with a "0 selections of mandatory HQ"-condition.
 
 ## **FAQ**
 
